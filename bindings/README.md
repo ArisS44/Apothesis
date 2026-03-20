@@ -83,7 +83,7 @@ The build produces `_apothesis_core.cpython-*.so` in the `build/` directory.
 
 ```bash
 cd bindings
-PYTHONPATH=build:. python3 example.py
+python3 example.py
 ```
 
 This prints output from both layers so you can see the difference between the

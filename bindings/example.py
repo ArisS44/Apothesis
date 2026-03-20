@@ -8,6 +8,11 @@ Layer 2 (apothesis.Site)       — Pythonic wrapper with properties and __repr__
 import sys
 import os
 
+# Ensure Python can find _apothesis_core (in build/) and apothesis/ (in .)
+_dir = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(_dir, "build"))
+sys.path.insert(0, _dir)
+
 # --- Layer 1: Raw C++ bindings ----------------------------------------------
 print("=" * 60)
 print("Layer 1: Raw pybind11 bindings (_apothesis_core.Site)")
@@ -39,7 +44,6 @@ print("=" * 60)
 print("Layer 2: Pythonic wrapper (apothesis.Site)")
 print("=" * 60)
 
-sys.path.insert(0, os.path.dirname(__file__))
 from apothesis import Site
 
 s = Site(id=7, height=5, label="O*")

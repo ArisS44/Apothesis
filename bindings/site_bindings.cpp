@@ -1,7 +1,4 @@
 //============================================================================
-//    Apothesis: A kinetic Monte Carlo (KMC) code for deposition processes.
-//    Python bindings - Layer 1: Raw pybind11 wrappers
-//
 //    This file exposes the C++ Site class to Python via pybind11.
 //    It provides a direct, thin mapping of the C++ API without
 //    adding any Pythonic convenience. The Pythonic layer (Layer 2)

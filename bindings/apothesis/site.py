@@ -23,18 +23,6 @@ class Site:
         Initial height of the site (default 0).
     label : str, optional
         Species label on this site (default ``""``).
-
-    Examples
-    --------
-    >>> from apothesis import Site
-    >>> s = Site(id=0, height=5, label="CO*")
-    >>> s.height
-    5
-    >>> s.label
-    'CO*'
-    >>> s.occupied = True
-    >>> s.occupied
-    True
     """
 
     def __init__(
